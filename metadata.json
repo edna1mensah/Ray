@@ -1,0 +1,6 @@
+{
+  "name": "SHS Course Advisor Ghana",
+  "description": "Interactive Ghanaian Senior High School (SHS) course selection advisor, quiz, career guide, schools directory, and CSSPS placement tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
